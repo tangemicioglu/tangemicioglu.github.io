@@ -11,6 +11,28 @@ const base = process.env.GARDEN_URL || 'http://127.0.0.1:8779';
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     const visit = async path => { await page.goto(base + path, {waitUntil: 'domcontentloaded'}); };
+    await visit('/');
+    const destinations = page.locator('#site-links a:visible');
+    const rows = () => destinations.evaluateAll(links => links.map(link => link.offsetTop));
+    assert.equal(new Set(await rows()).size, 1, 'Desktop links share one row');
+    await page.setViewportSize({width: 375, height: 812});
+    assert.equal(await page.locator('#site-nav button').count(), 0);
+    assert.deepEqual(await destinations.allTextContents(), ['Publications', 'Projects', 'Writing', 'Timeline', 'Map', 'CV']);
+    const tops = await rows();
+    assert.deepEqual(tops, [tops[0], tops[0], tops[0], tops[3], tops[3], tops[3]]);
+    assert.ok(tops[3] >= tops[0] + 44, 'Phone navigation uses two rows of three');
+    const contacts = page.locator('.author-profile a:visible');
+    assert.equal(await contacts.count(), 7, 'Email and profiles are directly accessible');
+    for (const links of [contacts, destinations]) {
+      assert.ok(await links.evaluateAll(nodes => nodes.every(link => link.offsetHeight >= 44)));
+    }
+    assert.ok(await page.evaluate(() => document.querySelector('#site-links').getBoundingClientRect().bottom <=
+      document.querySelector('.author-profile').getBoundingClientRect().top), 'Navigation leaves the profile accessible');
+    await page.locator('.site-nav__home').focus();
+    await page.keyboard.press('Tab');
+    assert.ok(await destinations.first().evaluate(link => link === document.activeElement));
+    await page.setViewportSize({width: 1440, height: 1000});
+
     await visit('/projects/');
     assert.deepEqual(await page.locator('button[data-category]').allTextContents(), ['research', 'independent', 'organizations', 'coursework']);
     assert.equal(await page.getByRole('heading', {name: 'Projects', exact: true}).count(), 1);
@@ -98,9 +120,10 @@ const base = process.env.GARDEN_URL || 'http://127.0.0.1:8779';
     assert.equal(await page.locator('.garden-series-nav').count(), 1);
 
     const data = await (await context.request.get(base + '/garden.json')).json();
-    assert.equal(data.items.length, 43);
+    const expected = require('../_data/garden.json');
+    const identities = items => items.map(item => [item.id, item.collection]);
+    assert.deepEqual(identities(data.items), identities(expected.items));
     assert.equal(data.items.find(item => item.id === 'cyoaif').kind, 'exploration');
-    assert.equal(data.items.filter(item => item.collection === 'posts').length, 1);
     for (const item of data.items) {
       const response = await context.request.get(base + item.url);
       assert.equal(response.status(), 200, item.url);

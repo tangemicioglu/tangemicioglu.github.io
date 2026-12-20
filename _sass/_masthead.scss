@@ -14,8 +14,12 @@
   &__inner-wrap {
     @include container;
     @include clearfix;
-    padding: 1em 1em 1em;
     font-family: $sans-serif-narrow;
+    padding: 0 1em;
+
+    @include breakpoint($large) {
+      padding: 1em;
+    }
 
     @include breakpoint($x-large) {
       max-width: $x-large;
@@ -31,23 +35,66 @@
   }
 }
 
-.masthead__menu {
+.site-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  a {
+    transition-property: color;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    color: $masthead-link-color;
+
+    &:hover, &[aria-current="page"] {
+      color: #24748e;
+    }
+
+    &:focus-visible {
+      outline: 2px solid #24748e;
+      outline-offset: 2px;
+    }
+  }
+
+  &__home {
+    font-weight: bold;
+    width: 100%;
+  }
 
   ul {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr);
     margin: 0;
     padding: 0;
-    clear: both;
-    list-style-type: none;
+    list-style: none;
   }
-}
 
-.masthead__menu-item {
-  display: block;
-  list-style-type: none;
-  white-space: nowrap;
+  li {
+    margin: 0;
+    border-top: 1px solid $border-color;
+  }
 
-  &--lg {
-    padding-right: 2em;
-    font-weight: 700;
+  @media (min-width: 33em) {
+    ul { grid-template-columns: repeat(6, auto); }
+  }
+
+  @include breakpoint($medium) {
+    justify-content: space-between;
+    &__home { width: auto; }
+    ul {
+      display: flex;
+      width: auto;
+      gap: 1.25rem;
+    }
+    li { border: 0; }
+  }
+
+  @include breakpoint($large) {
+    justify-content: flex-start;
+    &__home { margin-right: 3rem; }
+    ul { gap: 2rem; }
   }
 }

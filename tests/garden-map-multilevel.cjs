@@ -17,7 +17,7 @@ const belongs = (item, label) => item.areas.includes(label);
       const errors = [];
       page.on('pageerror', error => errors.push(error.message));
       await page.goto(base + mapPath, {waitUntil: 'domcontentloaded'});
-      await page.waitForFunction(() => window.gardenMap?.n === 43);
+      await page.waitForFunction(count => window.gardenMap?.n === count, expected.items.length);
       await page.evaluate(() => document.fonts.ready);
       const overview = await page.evaluate(() => {
         const m = window.gardenMap;
@@ -35,7 +35,7 @@ const belongs = (item, label) => item.areas.includes(label);
       assert.equal(overview.papers, 17);
       assert.ok(overview.allInBounds);
       assert.equal(overview.overflow, false);
-      assert.equal(new Set(overview.coordinates.map(i => `${i[1]},${i[2]}`)).size, 43);
+      assert.equal(new Set(overview.coordinates.map(i => `${i[1]},${i[2]}`)).size, expected.items.length);
       for (const track of expected.tracks) {
         const count = expected.items.filter(i => primaryOnly ? i.track === track.id : belongs(i, track.id)).length;
         assert.equal(overview.territoryCounts[track.id] || 0, count);
@@ -89,7 +89,7 @@ const belongs = (item, label) => item.areas.includes(label);
       await page.mouse.click(point.x, point.y);
       await page.locator(`.sm-card a.go[href="${paper.url}"]`).waitFor();
       assert.deepEqual(errors, []);
-      console.log(`${variant} ${width}px: 43 independent points, 17 papers, correct headings/filters and paper selection pass`);
+      console.log(`${variant} ${width}px: ${expected.items.length} independent points, 17 papers, correct headings/filters and paper selection pass`);
       await page.close();
     }
   } finally {
