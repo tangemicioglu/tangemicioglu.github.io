@@ -115,8 +115,9 @@
       {% endif %}
       </span>
       {% include resource-links.html links=post.links %}
-      {% if post.collection == 'projects' %}
-        {% assign coverage = site.data.press[post.slug] %}
+      {% if post.collection == 'projects' or post.show_project_press %}
+        {% assign press_project = post.project | default: post.slug %}
+        {% assign coverage = site.data.press[press_project] %}
         {% if coverage.featured.size > 0 %}
           {% include resource-links.html links=coverage.featured type="press" %}
         {% endif %}

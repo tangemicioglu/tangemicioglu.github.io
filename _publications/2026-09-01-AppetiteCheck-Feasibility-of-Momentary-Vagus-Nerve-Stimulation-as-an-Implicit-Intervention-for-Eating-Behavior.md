@@ -14,4 +14,5 @@ links:
 - [doi, doi, https://doi.org/10.1145/3831630]
 track: "therapeutics"
 project: "tvns-appetite-modulation"
+show_project_press: true
 ---

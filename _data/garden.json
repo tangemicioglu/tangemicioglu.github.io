@@ -1,8 +1,8 @@
 {
   "meta": {
-    "built": "2026-11-22",
-    "epoch": "2026-11-22",
-    "input_digest": "8c451290c78812588fe2dab0378e7fc981838a0ce4f4f338cd4bd1b428ab91d1",
+    "built": "2026-12-20",
+    "epoch": "2026-12-20",
+    "input_digest": "b4c8b1142052f3d26d180cab7cee96f05d0958e4a6adca132cb4f3ece40af5ce",
     "model": "Alibaba-NLP/gte-modernbert-base",
     "layout": {
       "name": "primary-groups-v1",
@@ -495,7 +495,7 @@
       "track": "therapeutics",
       "members": [],
       "start": "2026-07-28",
-      "end": "2026-11-22",
+      "end": "2026-12-20",
       "series": [
         {
           "id": "implicit-augmentation",
@@ -884,7 +884,7 @@
       "track": "bci",
       "members": [],
       "start": "2026-06-24",
-      "end": "2026-11-22",
+      "end": "2026-12-20",
       "series": [
         {
           "id": "measuring-bcis",
@@ -1476,7 +1476,7 @@
       "members": [
         "2026-09-01-AppetiteCheck-Feasibility-of-Momentary-Vagus-Nerve-Stimulation-as-an-Implicit-Intervention-for-Eating-Behavior"
       ],
-      "end": "2026-11-22",
+      "end": "2026-12-20",
       "series": [
         {
           "id": "implicit-augmentation",
@@ -1537,7 +1537,7 @@
       "track": "therapeutics",
       "members": [],
       "start": "2025-06-01",
-      "end": "2026-11-22",
+      "end": "2026-12-20",
       "series": [
         {
           "id": "passive-haptics",
@@ -1602,7 +1602,7 @@
       ],
       "members": [],
       "start": "2026-02-24",
-      "end": "2026-11-22",
+      "end": "2026-12-20",
       "series": [],
       "links": [],
       "backlinks": [],

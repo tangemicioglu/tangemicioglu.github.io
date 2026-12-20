@@ -63,6 +63,14 @@ layout: default
           {% if coverage %}{% include press-coverage.html coverage=coverage %}{% endif %}
         {% endif %}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
+        {% if page.show_project_press %}
+          {% assign coverage = site.data.press[page.project] %}
+          {% if coverage.featured.size > 0 %}
+            <p class="page__taxonomy"><strong>Press</strong>
+              {% include resource-links.html links=coverage.featured type="press" %}
+            </p>
+          {% endif %}
+        {% endif %}
       </section>
       {% include garden-relations.html %}
 

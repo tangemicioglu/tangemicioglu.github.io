@@ -68,8 +68,14 @@ const base = process.env.GARDEN_URL || 'http://127.0.0.1:8779';
     assert.equal(await page.locator('[data-garden-item]:visible').count(), 25);
     await page.getByRole('button', {name: 'Gallery view', exact: true}).click();
     assert.equal(await page.locator('.garden-archive.is-gallery').count(), 1);
+    const appetiteCheck = page.locator('[data-title^="AppetiteCheck:"]');
+    const media = container => container.locator('a:visible:has(.fa-newspaper)').evaluateAll(links =>
+      links.map(link => [link.textContent.trim(), link.href]));
+    const projectMedia = await media(appetiteCheck);
+    assert.deepEqual(projectMedia.map(([name]) => name), ['New York Post', 'Neuroscience News', 'TRT Haber', 'Exame']);
     await visit('/publications/');
     assert.equal(await page.locator('.garden-archive.is-gallery').count(), 1, 'Gallery preference carries to Publications');
+    assert.deepEqual(await media(appetiteCheck), projectMedia, 'Publication gallery links to the featured coverage');
     assert.equal(await page.locator('[data-garden-item]').count(), 17);
     const expectedCredits = [
       ['Master classes', 'Stephanie L Cernera*, Tan Gemicioglu* et al.'],
@@ -106,6 +112,10 @@ const base = process.env.GARDEN_URL || 'http://127.0.0.1:8779';
     await page.getByRole('button', {name: 'List view', exact: true}).click();
     assert.equal(await longPublication.locator('.garden-publication-authors').isVisible(), true, 'List view keeps full authors');
     assert.equal(await longPublication.locator('.garden-publication-abstract').isVisible(), true, 'List view keeps inline abstracts');
+    assert.deepEqual(await media(appetiteCheck), projectMedia, 'Publication list preserves the same coverage');
+    await appetiteCheck.locator('.garden-permalink').click();
+    await page.waitForURL('**/publications/*AppetiteCheck*/');
+    assert.deepEqual(await media(page.locator('.page__content')), projectMedia, 'The individual paper also links to coverage');
     await visit('/projects/?label=therapeutics&category=research');
     const filtered = await page.locator('[data-garden-item]:visible').evaluateAll(nodes => nodes.map(n => [n.dataset.category, n.dataset.areas]));
     assert.ok(filtered.length >= 4);
