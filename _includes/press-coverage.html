@@ -1,0 +1,27 @@
+<section aria-labelledby="press-coverage">
+  <h2 id="press-coverage">Press coverage</h2>
+  {% for group in include.coverage %}
+    {% if group[0] == 'announcement' %}{% continue %}{% endif %}
+    {% if group[0] == 'additional' %}
+      <details>
+        <summary>More coverage ({{ group[1].size }})</summary>
+    {% endif %}
+    <ul>
+      {% for article in group[1] %}
+        <li>
+          <strong>{{ article.outlet | escape }}</strong>
+          · <time datetime="{{ article.date | date: '%F' }}">{{ article.date | date: "%b %-d, %Y" }}</time><br>
+          <a href="{{ article.url | escape }}"{% if article.lang %} lang="{{ article.lang }}" hreflang="{{ article.lang }}"{% endif %}>{{ article.title | escape }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+    {% if group[0] == 'additional' %}</details>{% endif %}
+  {% endfor %}
+  {% assign announcement = include.coverage.announcement %}
+  {% if announcement %}
+    <p><strong>{{ announcement.outlet | escape }}</strong>
+      · <time datetime="{{ announcement.date | date: '%F' }}">{{ announcement.date | date: "%b %-d, %Y" }}</time><br>
+      <a href="{{ announcement.url | escape }}">{{ announcement.title | escape }}</a>
+    </p>
+  {% endif %}
+</section>

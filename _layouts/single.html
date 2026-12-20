@@ -58,6 +58,10 @@ layout: default
 
       <section class="page__content" itemprop="text">
         {{ content }}
+        {% if page.collection == 'projects' %}
+          {% assign coverage = site.data.press[page.slug] %}
+          {% if coverage %}{% include press-coverage.html coverage=coverage %}{% endif %}
+        {% endif %}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>
       {% include garden-relations.html %}

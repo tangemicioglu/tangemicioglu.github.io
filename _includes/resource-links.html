@@ -1,6 +1,7 @@
 {% for link in include.links %}
-  <a href="{{ link[2] | replace: ' ', '%20' | escape }}" style="text-decoration: none" class="page__taxonomy-item">
-    {% case link[1] %}
+  {% assign resource_type = include.type | default: link[1] %}
+  <a href="{{ link.url | default: link[2] | replace: ' ', '%20' | escape }}" style="text-decoration: none" class="page__taxonomy-item">
+    {% case resource_type %}
       {% when "video" %}
         <i class="fa fa-fw fab fa-youtube"></i>
       {% when "slides" %}
@@ -22,5 +23,5 @@
       {% else %}
         <i class="fa fa-fw far fa-link"></i>
     {% endcase %}
-    {{ link[0] }}</a>
+    {{ link.outlet | default: link[0] | escape }}</a>
 {% endfor %}

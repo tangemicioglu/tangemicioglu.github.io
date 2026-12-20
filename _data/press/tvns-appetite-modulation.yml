@@ -1,0 +1,53 @@
+featured:
+  - outlet: New York Post
+    title: "New wearable could help you eat less — but how it works is shocking"
+    date: 2026-12-13
+    url: https://nypost.com/2026/12/13/health/new-wearable-could-help-you-eat-less-but-how-it-works-is-shocking/
+  - outlet: Neuroscience News
+    title: "Neck Nerve Stimulation Curbs Appetite Without Drugs"
+    date: 2026-12-08
+    url: https://neurosciencenews.com/vagus-nerve-stimulation-appetite-32467/
+  - outlet: TRT Haber
+    title: "Bilim insanları ilaç veya bilinçli çaba olmadan daha az yemenin yolunu keşfetti"
+    lang: tr
+    date: 2026-12-18
+    url: https://www.trthaber.com/haber/saglik/bilim-insanlari-ilac-veya-bilincli-caba-olmadan-daha-az-yemenin-yolunu-kesfetti-967019.html
+  - outlet: Exame
+    title: "Cientistas testam nova forma de controlar o apetite com pulsos elétricos"
+    lang: pt-BR
+    date: 2026-12-08
+    url: https://exame.com/ciencia/cientistas-testam-nova-forma-de-controlar-o-apetite-com-pulsos-eletricos/
+
+additional:
+  - outlet: Türkiye Today
+    title: "Gentle nerve stimulation helps people eat less, researchers find"
+    date: 2026-12-19
+    url: https://www.turkiyetoday.com/lifestyle/gentle-nerve-stimulation-helps-people-eat-less-researchers-find-3234806
+  - outlet: SciTechDaily
+    title: "Scientists Discover a Way To Eat Less Without Medication or Conscious Effort"
+    date: 2026-12-17
+    url: https://scitechdaily.com/scientists-discover-a-way-to-eat-less-without-medication-or-conscious-effort/
+  - outlet: Il Sole 24 Ore
+    title: "Is it emotional eating or boredom-induced eating? Vagus nerve stimulation reduces calorie intake by 10 per cent"
+    date: 2026-12-16
+    url: https://en.ilsole24ore.com/art/whether-caused-by-emotional-hunger-or-boredom-vagus-nerve-stimulation-reduces-calorie-intake-by-10-per-cent-AJOMP2nC
+  - outlet: bild der wissenschaft
+    title: "Nervenstimulation könnte den Appetit zügeln"
+    lang: de
+    date: 2026-12-10
+    url: https://wissenschaft.de/artikel/nervenstimulation-koennte-den-appetit-zuegeln
+  - outlet: Earth.com
+    title: "Gentle electrical pulses to the neck may help people eat less while snacking"
+    date: 2026-12-09
+    url: https://www.earth.com/lifestyle/gentle-electrical-pulses-to-the-neck-may-help-people-eat-less-while-snacking/
+  - outlet: scinexx
+    title: "Leichter Stromreiz am Hals kann das Essen bremsen"
+    lang: de
+    date: 2026-12-08
+    url: https://www.scinexx.de/news/medizin/leichter-stromreiz-am-hals-kann-das-essen-bremsen/
+
+announcement:
+  outlet: Cornell Chronicle
+  title: "Gentle electrical pulse helps people eat less, Cornell Tech study finds"
+  date: 2026-12-07
+  url: https://news.cornell.edu/stories/2026/12/gentle-electrical-pulse-helps-people-eat-less-cornell-tech-study-finds

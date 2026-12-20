@@ -115,6 +115,12 @@
       {% endif %}
       </span>
       {% include resource-links.html links=post.links %}
+      {% if post.collection == 'projects' %}
+        {% assign coverage = site.data.press[post.slug] %}
+        {% if coverage.featured.size > 0 %}
+          {% include resource-links.html links=coverage.featured type="press" %}
+        {% endif %}
+      {% endif %}
     </p>
 
     <!-- <p class="archive__item-links">{{ post.links }}</p> -->
