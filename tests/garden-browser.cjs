@@ -8,6 +8,7 @@ const base = process.env.GARDEN_URL || 'http://127.0.0.1:8779';
   try {
     const context = await browser.newContext({viewport: {width: 1440, height: 1000}});
     const page = await context.newPage();
+    const expected = require('../_data/garden.json');
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     const visit = async path => { await page.goto(base + path, {waitUntil: 'domcontentloaded'}); };
@@ -76,7 +77,7 @@ const base = process.env.GARDEN_URL || 'http://127.0.0.1:8779';
     await visit('/publications/');
     assert.equal(await page.locator('.garden-archive.is-gallery').count(), 1, 'Gallery preference carries to Publications');
     assert.deepEqual(await media(appetiteCheck), projectMedia, 'Publication gallery links to the featured coverage');
-    assert.equal(await page.locator('[data-garden-item]').count(), 17);
+    assert.equal(await page.locator('[data-garden-item]').count(), expected.items.filter(item => item.kind === 'paper').length);
     const expectedCredits = [
       ['Master classes', 'Stephanie L Cernera*, Tan Gemicioglu* et al.'],
       ['BreathePulse', 'Tan Gemicioglu*, Thalia Viranda*, Yiran Zhao* et al.'],
@@ -130,7 +131,6 @@ const base = process.env.GARDEN_URL || 'http://127.0.0.1:8779';
     assert.equal(await page.locator('.garden-series-nav').count(), 1);
 
     const data = await (await context.request.get(base + '/garden.json')).json();
-    const expected = require('../_data/garden.json');
     const identities = items => items.map(item => [item.id, item.collection]);
     assert.deepEqual(identities(data.items), identities(expected.items));
     assert.equal(data.items.find(item => item.id === 'cyoaif').kind, 'exploration');

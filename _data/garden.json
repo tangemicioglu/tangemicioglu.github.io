@@ -1,8 +1,8 @@
 {
   "meta": {
-    "built": "2026-12-20",
-    "epoch": "2026-12-20",
-    "input_digest": "b4c8b1142052f3d26d180cab7cee96f05d0958e4a6adca132cb4f3ece40af5ce",
+    "built": "2026-12-22",
+    "epoch": "2026-12-22",
+    "input_digest": "c7a117d8536c11bdf9c4b92958ab84c4de470e1d21d7de4984b30f27d040334b",
     "model": "Alibaba-NLP/gte-modernbert-base",
     "layout": {
       "name": "primary-groups-v1",
@@ -203,8 +203,8 @@
         0.501,
         0.491
       ],
-      "x": -0.0864,
-      "y": 0.6983,
+      "x": 0.8973,
+      "y": -0.2497,
       "related_items": []
     },
     {
@@ -253,8 +253,8 @@
         0.6,
         0.591
       ],
-      "x": -0.3231,
-      "y": -0.7558,
+      "x": -0.8802,
+      "y": 0.3834,
       "related_items": []
     },
     {
@@ -300,8 +300,8 @@
         0.558,
         0.534
       ],
-      "x": -0.0384,
-      "y": 0.7746,
+      "x": 0.8284,
+      "y": -0.3293,
       "related_items": []
     },
     {
@@ -353,8 +353,8 @@
         0.598,
         0.595
       ],
-      "x": -0.1973,
-      "y": 0.6299,
+      "x": 0.7935,
+      "y": -0.1619,
       "related_items": []
     },
     {
@@ -404,8 +404,8 @@
         0.641,
         0.629
       ],
-      "x": 0.1317,
-      "y": -0.7792,
+      "x": -0.2461,
+      "y": 0.0246,
       "related_items": []
     },
     {
@@ -455,8 +455,8 @@
         0.67,
         0.632
       ],
-      "x": 0.2597,
-      "y": 0.0003,
+      "x": -0.0156,
+      "y": -0.2319,
       "related_items": [
         "brainbraille"
       ]
@@ -495,7 +495,7 @@
       "track": "therapeutics",
       "members": [],
       "start": "2026-07-28",
-      "end": "2026-12-20",
+      "end": "2026-12-22",
       "series": [
         {
           "id": "implicit-augmentation",
@@ -519,8 +519,8 @@
         0.641,
         0.637
       ],
-      "x": -0.1421,
-      "y": 0.1292,
+      "x": -0.2646,
+      "y": 0.4548,
       "related_items": []
     },
     {
@@ -581,8 +581,8 @@
         0.662,
         0.662
       ],
-      "x": 0.3555,
-      "y": -0.1858,
+      "x": -0.2212,
+      "y": -0.2274,
       "related_items": [
         "bcihub-tutorials"
       ]
@@ -643,8 +643,8 @@
         0.662,
         0.658
       ],
-      "x": -0.2478,
-      "y": -0.0462,
+      "x": -0.4165,
+      "y": 0.552,
       "related_items": []
     },
     {
@@ -685,20 +685,20 @@
       "backlinks": [],
       "similar": [
         "2025-10-12-EchoForce-Continuous-Grip-Force-Estimation",
+        "2026-10-11-Demonstrating-a-Vibrotactile-Ankle-Wrap-for-Post-Stroke-Rehabilitation-of-Lower-Limb-Spasticity",
         "touche",
         "vts-for-lls",
-        "passive-haptic-learning-piano",
-        "2025-09-27-Toward-Everyday-Perceptual-and-Physiological-Augmentation"
+        "passive-haptic-learning-piano"
       ],
       "similar_s": [
         0.961,
+        0.695,
         0.694,
         0.682,
-        0.662,
-        0.649
+        0.662
       ],
-      "x": -0.4105,
-      "y": -0.7409,
+      "x": -0.8137,
+      "y": 0.4551,
       "related_items": []
     },
     {
@@ -748,8 +748,8 @@
         0.53,
         0.529
       ],
-      "x": 0.2474,
-      "y": 0.3468,
+      "x": 0.5798,
+      "y": 0.0814,
       "related_items": []
     },
     {
@@ -799,8 +799,8 @@
         0.614,
         0.609
       ],
-      "x": 0.0923,
-      "y": 0.2897,
+      "x": 0.5801,
+      "y": 0.2636,
       "related_items": []
     },
     {
@@ -850,8 +850,8 @@
         0.599,
         0.596
       ],
-      "x": 0.656,
-      "y": -0.6139,
+      "x": -0.7366,
+      "y": -0.6177,
       "related_items": []
     },
     {
@@ -884,7 +884,7 @@
       "track": "bci",
       "members": [],
       "start": "2026-06-24",
-      "end": "2026-12-20",
+      "end": "2026-12-22",
       "series": [
         {
           "id": "measuring-bcis",
@@ -908,8 +908,8 @@
         0.639,
         0.637
       ],
-      "x": 0.4667,
-      "y": -0.0103,
+      "x": -0.1427,
+      "y": -0.4689,
       "related_items": [
         "2023-06-06-Transitional-Gestures-for-Enhancing-ITR-and-Accuracy-in-Movement-based-BCIs"
       ]
@@ -963,8 +963,8 @@
         0.592,
         0.591
       ],
-      "x": -0.2349,
-      "y": -0.7459,
+      "x": -0.9302,
+      "y": 0.2994,
       "related_items": []
     },
     {
@@ -1018,17 +1018,17 @@
         "2022-04-30-Passive-Haptic-Rehearsal-for-Accelerated-Piano-Skill-Acquisition",
         "2022-09-11-Learning-Piano-Songs-with-Passive-Haptic-Training-an-Interactive-Lesson",
         "touche",
-        "2026-09-27-Workshop-on-Augmenting-Human-Dexterity"
+        "2026-10-11-Demonstrating-a-Vibrotactile-Ankle-Wrap-for-Post-Stroke-Rehabilitation-of-Lower-Limb-Spasticity"
       ],
       "similar_s": [
         0.914,
         0.875,
         0.872,
         0.685,
-        0.674
+        0.68
       ],
-      "x": -0.6019,
-      "y": -0.3335,
+      "x": 0.1341,
+      "y": 0.6769,
       "related_items": []
     },
     {
@@ -1078,8 +1078,8 @@
         0.543,
         0.54
       ],
-      "x": 0.6294,
-      "y": -0.7771,
+      "x": -0.8698,
+      "y": -0.4934,
       "related_items": []
     },
     {
@@ -1129,8 +1129,8 @@
         0.591,
         0.583
       ],
-      "x": -0.4143,
-      "y": 0.507,
+      "x": 0.6531,
+      "y": -0.5021,
       "related_items": [
         "robotics-humanitarian-demining",
         "robomaster"
@@ -1185,8 +1185,8 @@
         0.589,
         0.586
       ],
-      "x": -0.2758,
-      "y": 0.4573,
+      "x": 0.4578,
+      "y": -0.5467,
       "related_items": [
         "robojackets-igvc",
         "robotics-humanitarian-demining"
@@ -1241,8 +1241,8 @@
         0.565,
         0.559
       ],
-      "x": -0.4409,
-      "y": 0.4127,
+      "x": 0.5497,
+      "y": -0.6088,
       "related_items": [
         "robojackets-igvc",
         "robomaster"
@@ -1306,8 +1306,8 @@
         0.729,
         0.723
       ],
-      "x": 0.0718,
-      "y": -0.311,
+      "x": -0.7492,
+      "y": -0.021,
       "related_items": [
         "2023-10-22-FingerSpeller-Camera-Free-Text-Entry-Using-Smart-Rings-for-American-Sign-Language-Fingerspelling-Recognition",
         "2023-04-23-Gaze-and-Tongue-A-Subtle-Hands-Free-Interaction-for-Head-worn-Devices",
@@ -1373,8 +1373,8 @@
         0.716,
         0.69
       ],
-      "x": -0.0661,
-      "y": -0.4747,
+      "x": -0.5118,
+      "y": 0.0119,
       "related_items": [
         "silentspeller"
       ]
@@ -1422,22 +1422,23 @@
       "links": [],
       "backlinks": [],
       "similar": [
+        "2026-10-11-Demonstrating-a-Vibrotactile-Ankle-Wrap-for-Post-Stroke-Rehabilitation-of-Lower-Limb-Spasticity",
         "vts-for-lls",
         "2025-09-27-Toward-Everyday-Perceptual-and-Physiological-Augmentation",
         "2026-09-27-Workshop-on-Augmenting-Human-Dexterity",
-        "echoforce",
-        "passive-haptic-learning-piano"
+        "echoforce"
       ],
       "similar_s": [
+        0.842,
         0.818,
         0.736,
         0.717,
-        0.694,
-        0.685
+        0.694
       ],
-      "x": -0.2649,
-      "y": 0.1402,
+      "x": -0.2811,
+      "y": 0.5987,
       "related_items": [
+        "2026-10-11-Demonstrating-a-Vibrotactile-Ankle-Wrap-for-Post-Stroke-Rehabilitation-of-Lower-Limb-Spasticity",
         "vts-for-lls",
         "2025-09-27-Toward-Everyday-Perceptual-and-Physiological-Augmentation",
         "2026-09-27-Workshop-on-Augmenting-Human-Dexterity"
@@ -1476,7 +1477,7 @@
       "members": [
         "2026-09-01-AppetiteCheck-Feasibility-of-Momentary-Vagus-Nerve-Stimulation-as-an-Implicit-Intervention-for-Eating-Behavior"
       ],
-      "end": "2026-12-20",
+      "end": "2026-12-22",
       "series": [
         {
           "id": "implicit-augmentation",
@@ -1500,8 +1501,8 @@
         0.662,
         0.658
       ],
-      "x": -0.1552,
-      "y": -0.0357,
+      "x": -0.5268,
+      "y": 0.5124,
       "related_items": []
     },
     {
@@ -1525,7 +1526,7 @@
       "venue": null,
       "authors": null,
       "teaser": "/images/vts-lls-concept.png",
-      "tended": "2025-06-01",
+      "tended": "2026-10-11",
       "areas": [
         "therapeutics",
         "haptics",
@@ -1535,9 +1536,11 @@
       "status": "active",
       "short": "VibroTone",
       "track": "therapeutics",
-      "members": [],
+      "members": [
+        "2026-10-11-Demonstrating-a-Vibrotactile-Ankle-Wrap-for-Post-Stroke-Rehabilitation-of-Lower-Limb-Spasticity"
+      ],
       "start": "2025-06-01",
-      "end": "2026-12-20",
+      "end": "2026-12-22",
       "series": [
         {
           "id": "passive-haptics",
@@ -1553,21 +1556,21 @@
       "links": [],
       "backlinks": [],
       "similar": [
+        "2026-10-11-Demonstrating-a-Vibrotactile-Ankle-Wrap-for-Post-Stroke-Rehabilitation-of-Lower-Limb-Spasticity",
         "touche",
         "echoforce",
         "2025-09-27-Toward-Everyday-Perceptual-and-Physiological-Augmentation",
-        "2025-10-12-EchoForce-Continuous-Grip-Force-Estimation",
-        "passive-haptic-learning-piano"
+        "2025-10-12-EchoForce-Continuous-Grip-Force-Estimation"
       ],
       "similar_s": [
+        0.876,
         0.818,
         0.682,
         0.663,
-        0.655,
-        0.651
+        0.655
       ],
-      "x": -0.3506,
-      "y": 0.1138,
+      "x": -0.168,
+      "y": 0.6883,
       "related_items": [
         "touche"
       ]
@@ -1602,7 +1605,7 @@
       ],
       "members": [],
       "start": "2026-02-24",
-      "end": "2026-12-20",
+      "end": "2026-12-22",
       "series": [],
       "links": [],
       "backlinks": [],
@@ -1620,8 +1623,8 @@
         0.583,
         0.567
       ],
-      "x": -0.1716,
-      "y": 0.7792,
+      "x": 0.9302,
+      "y": -0.3424,
       "related_items": []
     },
     {
@@ -1672,8 +1675,8 @@
         0.592,
         0.58
       ],
-      "x": 0.7653,
-      "y": 0.1439,
+      "x": -0.0815,
+      "y": -0.872,
       "related_items": []
     },
     {
@@ -1728,8 +1731,8 @@
         0.722,
         0.69
       ],
-      "x": 0.1974,
-      "y": -0.397,
+      "x": -0.6981,
+      "y": -0.1052,
       "related_items": [
         "2022-04-30-SilentSpeller-Towards-mobile-hands-free-silent-speech-text-entry-using-electropalatography",
         "2023-10-22-FingerSpeller-Camera-Free-Text-Entry-Using-Smart-Rings-for-American-Sign-Language-Fingerspelling-Recognition",
@@ -1779,17 +1782,17 @@
         "2024-12-01-Passive-Haptic-Rehearsal-for-Augmented-Piano-Learning-in-the-Wild",
         "passive-haptic-learning-piano",
         "2025-09-27-Toward-Everyday-Perceptual-and-Physiological-Augmentation",
-        "vts-for-lls"
+        "2026-10-11-Demonstrating-a-Vibrotactile-Ankle-Wrap-for-Post-Stroke-Rehabilitation-of-Lower-Limb-Spasticity"
       ],
       "similar_s": [
         0.923,
         0.921,
         0.875,
         0.623,
-        0.607
+        0.613
       ],
-      "x": -0.7653,
-      "y": -0.2145,
+      "x": 0.0137,
+      "y": 0.8614,
       "related_items": [
         "2022-09-11-Learning-Piano-Songs-with-Passive-Haptic-Training-an-Interactive-Lesson",
         "2024-12-01-Passive-Haptic-Rehearsal-for-Augmented-Piano-Learning-in-the-Wild"
@@ -1847,8 +1850,8 @@
         0.695,
         0.693
       ],
-      "x": 0.2159,
-      "y": -0.31,
+      "x": -0.7959,
+      "y": -0.1456,
       "related_items": [
         "2021-05-08-Mobile-Hands-Free-Silent-Speech-Texting-Using-SilentSpeller",
         "2023-10-22-FingerSpeller-Camera-Free-Text-Entry-Using-Smart-Rings-for-American-Sign-Language-Fingerspelling-Recognition"
@@ -1898,17 +1901,17 @@
         "2024-12-01-Passive-Haptic-Rehearsal-for-Augmented-Piano-Learning-in-the-Wild",
         "passive-haptic-learning-piano",
         "2025-09-27-Toward-Everyday-Perceptual-and-Physiological-Augmentation",
-        "2026-09-27-Workshop-on-Augmenting-Human-Dexterity"
+        "2026-10-11-Demonstrating-a-Vibrotactile-Ankle-Wrap-for-Post-Stroke-Rehabilitation-of-Lower-Limb-Spasticity"
       ],
       "similar_s": [
         0.923,
         0.915,
         0.872,
         0.642,
-        0.602
+        0.611
       ],
-      "x": -0.7151,
-      "y": -0.2887,
+      "x": 0.03,
+      "y": 0.7649,
       "related_items": [
         "2022-04-30-Passive-Haptic-Rehearsal-for-Accelerated-Piano-Skill-Acquisition",
         "2024-12-01-Passive-Haptic-Rehearsal-for-Augmented-Piano-Learning-in-the-Wild"
@@ -1966,8 +1969,8 @@
         0.698,
         0.683
       ],
-      "x": 0.055,
-      "y": -0.4912,
+      "x": -0.5895,
+      "y": -0.0484,
       "related_items": [
         "2023-04-23-Gaze-and-Tongue-A-Subtle-Hands-Free-Interaction-for-Head-worn-Devices",
         "2023-10-09-TongueTap-Multimodal-Tongue-Gesture-Recognition-with-Head-Worn-Devices"
@@ -2026,8 +2029,8 @@
         0.729,
         0.722
       ],
-      "x": -0.0199,
-      "y": -0.559,
+      "x": -0.6527,
+      "y": 0.1217,
       "related_items": [
         "2022-09-11-Tongue-Gestures-for-Hands-Free-Interaction-in-Head-Worn-Displays",
         "2023-10-09-TongueTap-Multimodal-Tongue-Gesture-Recognition-with-Head-Worn-Devices",
@@ -2088,8 +2091,8 @@
         0.669,
         0.661
       ],
-      "x": 0.4241,
-      "y": -0.1193,
+      "x": -0.1702,
+      "y": -0.3742,
       "related_items": [
         "itr-atlas"
       ]
@@ -2146,8 +2149,8 @@
         0.723,
         0.695
       ],
-      "x": -0.0715,
-      "y": -0.386,
+      "x": -0.5357,
+      "y": 0.1068,
       "related_items": [
         "2022-09-11-Tongue-Gestures-for-Hands-Free-Interaction-in-Head-Worn-Displays",
         "2023-04-23-Gaze-and-Tongue-A-Subtle-Hands-Free-Interaction-for-Head-worn-Devices",
@@ -2206,8 +2209,8 @@
         0.683,
         0.682
       ],
-      "x": 0.1089,
-      "y": -0.3916,
+      "x": -0.6707,
+      "y": -0.2061,
       "related_items": [
         "silentspeller",
         "2022-04-30-SilentSpeller-Towards-mobile-hands-free-silent-speech-text-entry-using-electropalatography",
@@ -2268,8 +2271,8 @@
         0.667,
         0.638
       ],
-      "x": -0.6536,
-      "y": -0.1641,
+      "x": 0.1418,
+      "y": 0.872,
       "related_items": [
         "2022-04-30-Passive-Haptic-Rehearsal-for-Accelerated-Piano-Skill-Acquisition",
         "2022-09-11-Learning-Piano-Songs-with-Passive-Haptic-Training-an-Interactive-Lesson"
@@ -2320,8 +2323,8 @@
         0.634,
         0.602
       ],
-      "x": -0.132,
-      "y": -0.1224,
+      "x": -0.5706,
+      "y": 0.5998,
       "related_items": []
     },
     {
@@ -2371,8 +2374,8 @@
         0.637,
         0.631
       ],
-      "x": 0.3234,
-      "y": -0.0645,
+      "x": -0.0978,
+      "y": -0.2984,
       "related_items": []
     },
     {
@@ -2417,8 +2420,8 @@
         0.659,
         0.63
       ],
-      "x": -0.3086,
-      "y": -0.1395,
+      "x": -0.4138,
+      "y": 0.6498,
       "related_items": []
     },
     {
@@ -2461,22 +2464,23 @@
       "similar": [
         "2026-09-27-Workshop-on-Augmenting-Human-Dexterity",
         "touche",
+        "2026-10-11-Demonstrating-a-Vibrotactile-Ankle-Wrap-for-Post-Stroke-Rehabilitation-of-Lower-Limb-Spasticity",
         "2025-04-24-Autonomic-Interfaces-for-Augmenting-Autonomic-Processes",
-        "2024-12-01-Passive-Haptic-Rehearsal-for-Augmented-Piano-Learning-in-the-Wild",
-        "passive-haptic-learning-piano"
+        "2024-12-01-Passive-Haptic-Rehearsal-for-Augmented-Piano-Learning-in-the-Wild"
       ],
       "similar_s": [
         0.796,
         0.736,
+        0.702,
         0.672,
-        0.667,
         0.667
       ],
-      "x": -0.2666,
-      "y": -0.438,
+      "x": -0.0787,
+      "y": 0.3958,
       "related_items": [
         "2026-09-27-Workshop-on-Augmenting-Human-Dexterity",
-        "touche"
+        "touche",
+        "2026-10-11-Demonstrating-a-Vibrotactile-Ankle-Wrap-for-Post-Stroke-Rehabilitation-of-Lower-Limb-Spasticity"
       ]
     },
     {
@@ -2512,20 +2516,20 @@
       "backlinks": [],
       "similar": [
         "echoforce",
+        "2026-10-11-Demonstrating-a-Vibrotactile-Ankle-Wrap-for-Post-Stroke-Rehabilitation-of-Lower-Limb-Spasticity",
         "touche",
         "vts-for-lls",
-        "passive-haptic-learning-piano",
-        "2026-09-27-Workshop-on-Augmenting-Human-Dexterity"
+        "passive-haptic-learning-piano"
       ],
       "similar_s": [
         0.961,
+        0.664,
         0.659,
         0.655,
-        0.633,
-        0.621
+        0.633
       ],
-      "x": -0.4914,
-      "y": -0.7044,
+      "x": -0.7299,
+      "y": 0.5055,
       "related_items": []
     },
     {
@@ -2537,7 +2541,7 @@
       "title": "AppetiteCheck: Feasibility of Momentary Vagus Nerve Stimulation as an Implicit Intervention for Eating Behavior",
       "date": "2026-09-01",
       "planted": "2026-08-30",
-      "git_modified": "2026-10-28",
+      "git_modified": "2026-12-20",
       "excerpt": "Overeating and emotional eating are common health issues that affect people even without an eating disorder. The vagus nerve plays a critical role in the gut-brain axis, and implanted vagus nerve stimulators have been associated with reduced appetite. In this paper, we propose transcutaneous cervical vagus nerve stimulation (tcVNS) as a ubiquitous system to provide immediate, low-effort interventi",
       "tags": [
         "vagus-nerve-stimulation",
@@ -2576,8 +2580,8 @@
         0.644,
         0.633
       ],
-      "x": -0.2203,
-      "y": -0.1313,
+      "x": -0.5083,
+      "y": 0.6752,
       "related_items": []
     },
     {
@@ -2616,22 +2620,80 @@
       "similar": [
         "2025-09-27-Toward-Everyday-Perceptual-and-Physiological-Augmentation",
         "touche",
+        "2026-10-11-Demonstrating-a-Vibrotactile-Ankle-Wrap-for-Post-Stroke-Rehabilitation-of-Lower-Limb-Spasticity",
         "passive-haptic-learning-piano",
-        "assistive-interface-smart-stove",
-        "echoforce"
+        "assistive-interface-smart-stove"
       ],
       "similar_s": [
         0.796,
         0.717,
+        0.68,
         0.674,
-        0.655,
-        0.641
+        0.655
       ],
-      "x": -0.4083,
-      "y": -0.3528,
+      "x": 0.0952,
+      "y": 0.3411,
       "related_items": [
         "2025-09-27-Toward-Everyday-Perceptual-and-Physiological-Augmentation",
         "touche"
+      ]
+    },
+    {
+      "id": "2026-10-11-Demonstrating-a-Vibrotactile-Ankle-Wrap-for-Post-Stroke-Rehabilitation-of-Lower-Limb-Spasticity",
+      "url": "/publications/2026-10-11-Demonstrating-a-Vibrotactile-Ankle-Wrap-for-Post-Stroke-Rehabilitation-of-Lower-Limb-Spasticity/",
+      "source": "_publications/2026-10-11-Demonstrating-a-Vibrotactile-Ankle-Wrap-for-Post-Stroke-Rehabilitation-of-Lower-Limb-Spasticity.md",
+      "kind": "paper",
+      "collection": "publications",
+      "title": "Demonstrating a Vibrotactile Ankle Wrap for Post-Stroke Rehabilitation of Lower Limb Spasticity",
+      "date": "2026-10-11",
+      "planted": "2026-12-22",
+      "git_modified": "2026-12-22",
+      "excerpt": "Lower-limb spasticity after stroke can restrict gait, balance, and independence, increasing the risk of falls while reducing the quality of life of people who’ve had a stroke. Yet, current rehabilitation approaches outside the hospital remain expensive and inaccessible to many people post-stroke. Wearable vibrotactile stimulation (VTS) has emerged as an approach for enabling low-cost, at-home reha",
+      "tags": [
+        "haptics",
+        "wearables",
+        "rehabilitation",
+        "stroke",
+        "spasticity"
+      ],
+      "category": "demo",
+      "venue": "Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp/ISWC '26 Adjunct), pp. 2191–2195",
+      "authors": "Tan Gemicioglu, Jeffry Tan, Caitlyn Seim, Joan Stilling, Tanzeem Choudhury",
+      "teaser": "/images/vts-ankle-wrap-ubicomp-2026-demo.png",
+      "tended": "2026-10-11",
+      "areas": [
+        "therapeutics",
+        "haptics",
+        "wearables",
+        "augmentation"
+      ],
+      "project": "vts-for-lls",
+      "short": "Vibrotactile Ankle Wrap",
+      "teaser_position": "left center",
+      "track": "therapeutics",
+      "members": [],
+      "series": [],
+      "links": [],
+      "backlinks": [],
+      "similar": [
+        "vts-for-lls",
+        "touche",
+        "2025-09-27-Toward-Everyday-Perceptual-and-Physiological-Augmentation",
+        "echoforce",
+        "2026-09-27-Workshop-on-Augmenting-Human-Dexterity"
+      ],
+      "similar_s": [
+        0.876,
+        0.842,
+        0.702,
+        0.695,
+        0.68
+      ],
+      "x": -0.2663,
+      "y": 0.6955,
+      "related_items": [
+        "touche",
+        "2025-09-27-Toward-Everyday-Perceptual-and-Physiological-Augmentation"
       ]
     }
   ]

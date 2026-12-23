@@ -32,7 +32,7 @@ const belongs = (item, label) => item.areas.includes(label);
       });
       assert.deepEqual(overview.coordinates, expected.items.map(i => [i.id, i.x, i.y]));
       assert.equal(overview.hiddenMemberRule, false);
-      assert.equal(overview.papers, 17);
+      assert.equal(overview.papers, expected.items.filter(item => item.kind === 'paper').length);
       assert.ok(overview.allInBounds);
       assert.equal(overview.overflow, false);
       assert.equal(new Set(overview.coordinates.map(i => `${i[1]},${i[2]}`)).size, expected.items.length);
@@ -89,7 +89,7 @@ const belongs = (item, label) => item.areas.includes(label);
       await page.mouse.click(point.x, point.y);
       await page.locator(`.sm-card a.go[href="${paper.url}"]`).waitFor();
       assert.deepEqual(errors, []);
-      console.log(`${variant} ${width}px: ${expected.items.length} independent points, 17 papers, correct headings/filters and paper selection pass`);
+      console.log(`${variant} ${width}px: ${expected.items.length} independent points, ${overview.papers} papers, correct headings/filters and paper selection pass`);
       await page.close();
     }
   } finally {
